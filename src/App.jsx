@@ -27,7 +27,7 @@ const modes = {
     eyebrow: 'ENGINEERING / BUILDS',
     title: <>Curious about systems.<br/><em>Serious about craft.</em></>,
     copy: 'Explore the things I build, the tools I work with and the engineering decisions behind practical software and connected systems.',
-    cta: 'Open the build log',
+    cta: 'Explore engineering work',
     target: '#work'
   }
 };
